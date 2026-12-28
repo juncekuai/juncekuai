@@ -34,8 +34,8 @@ I enjoy bridging principled mathematical formulations with practical, low-overhe
 ## Education
 
 - **Tianjin University**, Tianjin, China  
-  *[M.S. / Ph.D.] Student*, [Your School / Department]  
-  *[Start Year] – Present*  
+  *[M.S. ] Student*, [Your School / Department]  
+  *[2025.09] – Present*  
   *Research Focus:* Graph Foundation Models
 
 ## News
