@@ -34,7 +34,7 @@ I enjoy bridging principled mathematical formulations with practical, low-overhe
 ## Education
 
 - **Tianjin University**, Tianjin, China  
-  *[M.S. ] Student*, [School of Computer Science and Technology, College of Intelligence and Computing, Tianjin University]  
+  *[M.S. ] Student*, [Computer Technology, School of Future Technology, Tianjin University]  
   *[2025.09] – Present*  
   *Research Focus:* Graph Foundation Models
 
